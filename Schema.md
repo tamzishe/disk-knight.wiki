@@ -1,6 +1,3 @@
-
-<img alt="supabase-schema" src="https://github.com/user-attachments/assets/7cbc9fda-fa3f-48e0-802d-6db84a5894b8" />
-
 ## Table `users`
 
 ### Columns
